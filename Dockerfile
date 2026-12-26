@@ -1,5 +1,5 @@
-# Multi-stage build for Next.js production - Node.js 24 TEST VERSION
-FROM node:24-alpine AS base
+# Multi-stage build for Next.js production - Node.js 26
+FROM node:26.15.1-alpine AS base
 
 # Install dependencies only when needed
 FROM base AS deps
